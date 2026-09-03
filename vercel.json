@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/xhm-ui-overview/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
